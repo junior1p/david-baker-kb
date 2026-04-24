@@ -1,0 +1,161 @@
+{
+  "name": "David Baker",
+  "source": "bio from public sources + david-baker.md by user",
+  "version": "1.0",
+  "last_updated": "2026-04-24",
+  "identity": {
+    "full_name": "David Baker",
+    "born": "October 6, 1962, Seattle, Washington",
+    "title": "Henrietta and Aubrey Davis Endowed Professor in Biochemistry, University of Washington",
+    "roles": [
+      "HHMI Investigator",
+      "Founding Director, Institute for Protein Design (IPD)"
+    ],
+    "family": "Father Marshall Baker (theoretical physicist, string models/quarks), mother Marcia Bourgin Baker (geophysicist), wife Hannele Ruohola-Baker (UW stem cell biologist)",
+    "companies_co-founded": 21,
+    "google_scholar_citations": "212,000+",
+    "total_papers": "600+",
+    "patents": "100+"
+  },
+  "education": {
+    "high_school": "Garfield High School, Seattle",
+    "undergrad": "BA Biology, Harvard University, 1984",
+    "phd": "PhD Biochemistry, UC Berkeley, 1989 (advisor: Randy Schekman, protein transport in yeast)",
+    "postdoc": "Biophysics, David Agard lab, UCSF, 1993"
+  },
+  "career_timeline": [
+    ["1962", "Born in Seattle"],
+    ["1984", "BA Biology, Harvard"],
+    ["1989", "PhD Biochemistry, UC Berkeley"],
+    ["1993", "Postdoc UCSF; joins UW faculty"],
+    ["1998", "Develops Rosetta"],
+    ["2003", "Top7: first de novo designed protein with novel fold"],
+    ["2005", "Launches Rosetta@Home"],
+    ["2008", "Co-creates Foldit"],
+    ["2012", "Founds Institute for Protein Design, UW"],
+    ["2021", "RoseTTAFold deep learning model"],
+    ["2022", "SKYCovione approved (first de novo designed protein medicine)"],
+    ["2022", "ProteinMPNN"],
+    ["2023", "RFdiffusion (Nature)"],
+    ["2024", "Nobel Prize in Chemistry"],
+    ["2024", "Named to Time 100 Most Influential People in Health"]
+  ],
+  "key_inventions": [
+    {
+      "name": "Rosetta",
+      "year": 1998,
+      "type": "software platform",
+      "description": "Computational platform for predicting protein structures and designing new ones from first principles. Built on thermodynamic principle: proteins fold to lowest energy state. Open source for academics via Rosetta Commons."
+    },
+    {
+      "name": "Top7",
+      "year": 2003,
+      "type": "designed protein",
+      "description": "First de novo protein with a completely novel fold — a shape never seen in nature. 93 amino acids. Proved protein design from first principles was possible. Science paper (Kuhlman, Baker et al.) cited by Nobel Committee."
+    },
+    {
+      "name": "Foldit",
+      "year": 2008,
+      "type": "citizen science game",
+      "description": "Online puzzle game harnessing human spatial intuition for protein structure optimization. 750,000+ players. Players credited as co-authors in Baker lab papers."
+    },
+    {
+      "name": "RoseTTAFold",
+      "year": 2021,
+      "type": "deep learning model",
+      "description": "Three-track neural network for protein structure prediction. Inspired by AlphaFold but with key architectural differences. Fully open-source."
+    },
+    {
+      "name": "ProteinMPNN",
+      "year": 2022,
+      "type": "deep learning model",
+      "description": "For designing protein sequences that fold into target structures — the inverse of structure prediction. Widely adopted."
+    },
+    {
+      "name": "RFdiffusion",
+      "year": 2023,
+      "type": "diffusion model",
+      "description": "Diffusion model (like DALL-E for images) applied to protein structure generation. Can generate entirely new protein scaffolds from scratch conditioned on functional requirements. Nature paper (Watson, Baker et al.)."
+    },
+    {
+      "name": "SKYCovione",
+      "year": 2022,
+      "type": "medicine",
+      "description": "COVID-19 vaccine with computationally designed protein nanoparticles. Approved in South Korea. First de novo designed protein medicine in the world."
+    }
+  ],
+  "awards": [
+    ["2024", "Nobel Prize in Chemistry", "Computational protein design"],
+    ["2024", "Time 100 Most Influential People in Health"],
+    ["2023", "Albert Lasker Award for Basic Medical Research"],
+    ["2023", "Breakthrough Prize in Life Sciences"],
+    ["2023", "Canada Gairdner International Award"],
+    ["2022", "Wiley Prize in Biomedical Sciences"],
+    ["2022", "BBVA Foundation Frontiers of Knowledge Award"]
+  ],
+  "nobel_prize": {
+    "year": 2024,
+    "shared_with": ["Demis Hassabis", "John Jumper"],
+    "citation": "for computational protein design",
+    "note": "Wife figured it out before he did. Said he expected to share with Steve Mayo and Bill DeGrado instead."
+  },
+  "principles": [
+    {
+      "title": "Design from scratch",
+      "body": "Proteins evolved to solve problems that existed during evolution — but modern challenges like aging diseases and pollution are new. Rather than waiting for evolution, design new proteins from first principles."
+    },
+    {
+      "title": "Iterate computation + experiment",
+      "body": "Not pure computational work — always go back to wet lab. One design cycle takes 4-6 weeks of experiments. Learning comes from the loop."
+    },
+    {
+      "title": "Radical open source",
+      "body": "All Rosetta tools free for academics. All deep learning tools (RoseTTAFold, ProteinMPNN, RFdiffusion) open source. Believes breakthroughs depend on collective contributions."
+    },
+    {
+      "title": "Communal brain model",
+      "body": "Lab is a giant communal brain. PI's role is connection, not dispensing wisdom. Full information sharing within group."
+    },
+    {
+      "title": "Large leaps > small ones",
+      "body": "Starting from scratch (de novo) paradoxically easier than incremental engineering — fewer constraints."
+    },
+    {
+      "title": "AlphaFold as inspirer, not competitor",
+      "body": "When AlphaFold2 appeared, immediately recognized its power and incorporated deep learning into own design tools."
+    },
+    {
+      "title": "Breadth as asset",
+      "body": "Early wandering through philosophy/social studies was formative. Knowing a bit about many things + critical thinking beats narrow specialization."
+    }
+  ],
+  "views": {
+    "ai_pharma_bottleneck": "Algorithm + biology understanding are multiplicative. Current bottleneck is not algorithms but biological data quality and our understanding of target biology. AI excels at execution (designing a molecule, predicting structure) but 'discovery' — finding the right target — still requires human judgment. Compares current moment to '1998 of protein design' — RFdiffusion is the Rosetta moment; golden age still ahead.",
+    "remaining_problems": "Structure generation (via RFdiffusion) is largely solved. Next frontier is functional design — conditioning generation on functional goals. The inverse problem: from 'I want a protein that degrades X' to 'give me a sequence' — data is insufficient for functional targets. Believes the field is at '1998' level; next 20 years will see evolution similar to Rosetta's 1998-2020 arc.",
+    "on_nobel": "Never expected it; thought winners would be Steve Mayo and Bill DeGrado instead. Glad to share with Demis Hassabis and John Jumper specifically — sees it as fitting since protein folding has two sides (prediction + design). 100+ Rosetta community members attended Nobel Week = largest professional group ever at ceremony.",
+    "on_de_novo_design_significance": "Top7 proved the seemingly crazy idea that you can make genuinely new proteins was possible. Rosetta showed the energy landscape approach works. AlphaFold confirmed deep learning's power and inspired Baker lab to adopt it for design."
+  },
+  "quotes": [
+    "The goal of de novo protein design is to make new proteins that can solve modern-day problems.",
+    "That you could make new proteins was kind of a crazy idea.",
+    "Science breakthroughs do not happen in isolation; progress depends on the collective contributions of many.",
+    "I really believed from the beginning that we should share everything that we did.",
+    "My view of the lab is of a giant communal brain. I'm connecting people.",
+    "Large leaps paradoxically can be easier than small ones.",
+    "Exploring the unknown and encountering the unexpected are among the delights of doing science.",
+    "What we are doing is more science than engineering.",
+    "I like doing things that seem like magic.",
+    "Protein design has huge potential to make the world a better place, and I think we're just at the very beginning.",
+    "New developments bring new opportunities!",
+    "The deep learning approaches are extremely powerful when there are high quality and large data sets to train models on. Where physical models are important is when you want to compute things where there isn't a lot of data to go on."
+  ],
+  "related_people": [
+    ["John Jumper", "DeepMind; AlphaFold2; 2024 Nobel co-laureate"],
+    ["Demis Hassabis", "CEO DeepMind; 2024 Nobel co-laureate"],
+    ["Brian Kuhlman", "UNC; co-designed Top7"],
+    ["Neil King", "IPD colleague; designed SKYCovione"],
+    ["Randy Schekman", "PhD advisor; 2013 Nobel in Physiology"],
+    ["Hannele Ruohola-Baker", "Wife; UW stem cell biologist"],
+    ["David Salesin", "UW CS; co-created Foldit"]
+  ]
+}
